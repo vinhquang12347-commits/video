@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HD Vẽ Tay – Du Học Hải Dương</title>
+<title>VQ Phim AI Media – Vẽ Tay</title>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="/icon-180.png">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -102,7 +102,7 @@
 </head>
 <body>
 <div id="login" class="card hide">
-  <h2>HD Vẽ Tay – Du Học Hải Dương</h2>
+  <h2>VQ Phim AI Media – Vẽ Tay</h2>
   <label>Mật khẩu</label>
   <input type="password" id="pw" autocomplete="current-password">
   <p><button class="btn" onclick="login()">Vào</button> <span id="loginMsg" class="muted"></span></p>
@@ -110,7 +110,7 @@
 
 <div id="app" class="hide">
 <header>
-  <b>HD Vẽ Tay</b>
+  <b>Vẽ Tay</b>
   <nav>
     <button data-tab="lam" class="on">Làm video</button>
     <button data-tab="ds">Đã làm</button>
@@ -191,7 +191,7 @@
         <summary><b>Cách nhanh hơn: tạo trợ lý riêng trong ChatGPT hoặc Gemini (làm một lần)</b></summary>
         <ol class="muted" style="padding-left:18px">
           <li>Bấm <b>Chép hướng dẫn trợ lý</b> bên dưới.</li>
-          <li><b>ChatGPT</b> (trên máy tính hoặc chatgpt.com): GPTs → <b>Tạo</b> → tab <b>Cấu hình</b> → dán vào ô <b>Hướng dẫn</b>, đặt tên "Kịch bản Du Học Hải Dương", bật <b>Tìm kiếm web</b> → <b>Tạo</b> (chọn "Chỉ mình tôi").</li>
+          <li><b>ChatGPT</b> (trên máy tính hoặc chatgpt.com): GPTs → <b>Tạo</b> → tab <b>Cấu hình</b> → dán vào ô <b>Hướng dẫn</b>, đặt tên "Kịch bản VQ Phim AI Media", bật <b>Tìm kiếm web</b> → <b>Tạo</b> (chọn "Chỉ mình tôi").</li>
           <li><b>Gemini</b>: Gems → <b>Gem mới</b> → dán vào ô <b>Hướng dẫn</b> → Lưu.</li>
           <li>Từ nay chỉ cần gõ: <i>"Chủ đề: học bổng Bộ Giáo dục Đài Loan. Độ dài: 1 phút"</i>, trợ lý tự tìm nguồn và trả kịch bản đúng định dạng để dán vào bước 2.</li>
         </ol>
@@ -248,7 +248,7 @@
       </details>
       <label>Tô màu hình</label>
       <div class="tabs3"><button class="chip on" id="mauIt" type="button" onclick="mauSet('it')">2 ô điểm nhấn</button><button class="chip" id="mauHet" type="button" onclick="mauSet('het')">Tất cả các ô</button></div>
-      <label>Hotline hiện ở ô cuối video (dưới chữ "Inbox Du Học Hải Dương") và trong bài đăng</label>
+      <label>Hotline hiện ở ô cuối video (dưới chữ "Inbox VQ Phim AI Media") và trong bài đăng</label>
       <input type="text" id="phone" placeholder="VD: Hotline/Zalo: 09xx xxx xxx" onchange="localStorage.setItem('hdvt_contact', this.value)">
       <label style="display:flex;gap:10px;align-items:flex-start;color:#333;font-size:15px;margin-top:12px"><input type="checkbox" id="cta" checked onchange="localStorage.setItem('hdvt_cta', this.checked ? '1' : '0')" style="width:auto"> Cuối video: hiện lần lượt 4 biểu tượng tim · lưu · chia sẻ · theo dõi kèm tiếng "tách", và đọc câu "Thả tim, lưu video và theo dõi kênh…" nếu kịch bản chưa có</label>
       <p><button class="btn" id="go" onclick="make()">Tạo video</button></p>
@@ -347,7 +347,7 @@ Có TOPIK sớm | = hồ sơ càng có lợi
 Vì vậy, có TOPIK càng sớm thì làm hồ sơ càng có lợi.
 
 Bạn có TOPIK cấp mấy? | Comment hoặc inbox nhé! @logo
-Bạn đang có TOPIK cấp mấy? Comment nhé, hoặc inbox Du Học Hải Dương để được tư vấn lộ trình.`;
+Bạn đang có TOPIK cấp mấy? Comment nhé, hoặc inbox VQ Phim AI Media để được tư vấn lộ trình.`;
 
 const $ = id => document.getElementById(id);
 let LEN = 60, KHO = null, PA = {}, PA_RX = null;
@@ -440,7 +440,7 @@ const RULES = `QUY TẮC NỘI DUNG (bắt buộc):
 2. Mỗi con số, ngày tháng, số tiền, điều kiện trong kịch bản phải có trong trang bạn đã mở. Không có thì bỏ hẳn, không đoán, không làm tròn khác đi.
 3. Ưu tiên thông tin mới nhất; nếu trang không ghi năm áp dụng thì nói rõ trong phần KIỂM TRA.
 4. Văn nói tự nhiên, câu ngắn, thân thiện với học sinh và phụ huynh. Không hứa hẹn kiểu "chắc chắn đỗ", "100% miễn phí".
-5. Ô đầu là câu hỏi hoặc điều bất ngờ gây tò mò ngay 3 giây đầu. Ô cuối là lời kêu gọi comment hoặc inbox Du Học Hải Dương.
+5. Ô đầu là câu hỏi hoặc điều bất ngờ gây tò mò ngay 3 giây đầu. Ô cuối là lời kêu gọi comment hoặc inbox VQ Phim AI Media.
 
 ĐỊNH DẠNG (giữ đúng tuyệt đối; chữ thường; không markdown, không dấu * #, không emoji, không đánh số "Ô 1"):
 TIÊU ĐỀ: (một dòng)
@@ -483,7 +483,7 @@ function tenChuDe() {   // tự điền chủ đề, không đè lên chủ đ�
 // hình trong kho hợp với bài giới thiệu trường (chỉ đưa tên nào đang có thật trong kho)
 const HINH_TRUONG = 'cong_truong_dai_hoc truong_dai_hoc truong_nao_phu_hop hoc_sinh_xem_gioi_thieu_truong hoc_sinh_ngac_nhien hoc_sinh_suy_nghi_chon_nganh hoc_sinh_tim_thong_tin_dien_thoai la_ban_dinh_huong nga_re_hai_con_duong thap_101 tau_cao_toc_dai_loan di_xe_buyt mua_the_giao_thong lac_duong giang_duong giao_su_giang_bai lop_hoc_tieng hoc_tieng_trung hoc_tieng_han nhom_hoc_tieng luyen_noi_cung_ban sach_giao_trinh_tieng the_tu_vung thi_tocfl_may_tinh chung_chi_tocfl chung_chi_topik hoc_nhu_the_nao hoc_thong_qua_du_an hoc_nghe_trong_xuong phong_thi_nghiem thuc_tap_cong_ty lam_viec_gi chuyen_nganh_hoc hoc_nganh_gi nganh_co_khi_ky_thuat nganh_cong_nghe_thong_tin nganh_dien_tu_ban_dan nganh_quan_tri_khach_san nganh_kinh_doanh_quoc_te nganh_lam_dep nganh_dau_bep nganh_logistics nganh_dieu_duong cau_lac_bo_am_nhac giao_luu_van_hoa_quoc_te quan_ly_thoi_gian ke_hoach_hoc_tap dong_hoc_phi phi_cho_truong bam_may_tinh_chi_phi chi_phi_du_hoc bo_me_lo_hoc_phi so_chi_tieu_hang_ngay the_bao_hiem_y_te hoc_bong nhan_tien_hoc_bong nhan_giay_khen diem_chuyen_can bang_diem ky_tuc_xa_dai_loan ky_tuc_xa_han_quoc phong_ky_tuc_xa_hai_nguoi phong_tro don_dang_ky_nhap_hoc ho_so_du_hoc nop_ho_so danh_sach_kiem_tra_ho_so lich_khoanh_han_chot tiec_nuoi_vi_tre_han phong_van_visa nhan_visa_vui_mung giay_phep_lam_them gioi_han_gio_lam_them lam_chui thu_canh_bao_nha_truong tu_van_vien_gio_ngon_tro_canh_bao giay_xac_nhan_so_du tuoi_18_den_22 gia_dinh_hop_ban_ke_hoach phu_huynh_lo_lang tu_van_phu_huynh bang_tot_nghiep le_tot_nghiep leo_bac_thang_muc_tieu may_bay_cat_canh chuan_bi_vali tro_ly_khoa hoc_sinh_co_don giao_vien_ban_ngu bi_om_nam_giuong'.split(' ');
 const DONG_TRUONG = `CẤM viết những câu sau, vì dán vào trường nào cũng đúng:
-- "Bạn muốn đi du học mà chưa biết chọn trường nào?", "Hôm nay Du Học Hải Dương sẽ giới thiệu...", "Đến đây chắc hẳn nhiều bạn...", "Thử tưởng tượng...", "Vậy trường có gì thú vị?"
+- "Bạn muốn đi du học mà chưa biết chọn trường nào?", "Hôm nay VQ Phim AI Media sẽ giới thiệu...", "Đến đây chắc hẳn nhiều bạn...", "Thử tưởng tượng...", "Vậy trường có gì thú vị?"
 - "vô cùng thuận tiện", "môi trường năng động", "cơ sở vật chất hiện đại", "lợi thế đáng cân nhắc", "theo thông tin của trung tâm" lặp đi lặp lại.
 - Ô chỉ để chuyển ý hoặc chỉ khuyên "hãy hỏi kỹ". Muốn khuyên thì nói rõ hỏi câu gì và vì sao.
 
@@ -500,7 +500,7 @@ function lenhTruong() {
   const h = HE[$('he').value], id = schoolId(), photos = ((KHO && KHO.truong) || {})[id] || [], facts = $('facts').value.trim(), ph = x => Math.max(1, Math.round((cells - 3) * x));
   const hinh = HINH_TRUONG.filter(n => KHO && KHO.names.includes(n)), nay = new Date().toLocaleDateString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' });
   const luat = RULES.replace(/5\. Ô đầu là[^\n]*\n/, '').replace(/Không tự thêm @tên hình nào khác[^\n]*\n/, 'Lời đọc luôn nằm ở dòng riêng bên dưới dòng CHỮ TO | chữ nhỏ.\n');
-  return `Bạn là người tư vấn du học lâu năm của Du Học Hải Dương, nói thẳng, tính tiền kỹ cho phụ huynh, không quảng cáo hộ trường. Hãy viết kịch bản video vẽ tay dọc (TikTok/Reels) về: ${$('topic').value.trim() || 'giới thiệu ' + tenTruong()}.
+  return `Bạn là người tư vấn du học lâu năm của VQ Phim AI Media, nói thẳng, tính tiền kỹ cho phụ huynh, không quảng cáo hộ trường. Hãy viết kịch bản video vẽ tay dọc (TikTok/Reels) về: ${$('topic').value.trim() || 'giới thiệu ' + tenTruong()}.
 Hệ cần giới thiệu: ${h.ten}. Người xem chính: ${h.nguoi}, và bố mẹ của họ.
 Hôm nay là ${nay}.
 Độ dài: ${cells} Ô kể cả Ô kết, tổng lời đọc khoảng ${words} tiếng.
@@ -594,7 +594,7 @@ function promptText() {
   const plan = `khoảng ${nice}: ${cells} Ô (${cells - 1} Ô nội dung + 1 Ô kết), tổng lời đọc khoảng ${words} tiếng` +
     (sec > 240 ? '. Video dài: chia nội dung thành các phần rõ ràng, mỗi phần khoảng 8 Ô (máy sẽ vẽ mỗi phần trên một bảng riêng)' : '');
   const facts = $('facts').value.trim();
-  return `Bạn là biên tập viên nội dung của trung tâm Du Học Hải Dương (du học Đài Loan và Hàn Quốc). Hãy viết kịch bản cho một video vẽ tay dọc (TikTok/Reels) về chủ đề: ${$('topic').value.trim() || '(chủ đề)'}.
+  return `Bạn là biên tập viên nội dung của trung tâm VQ Phim AI Media (du học Đài Loan và Hàn Quốc). Hãy viết kịch bản cho một video vẽ tay dọc (TikTok/Reels) về chủ đề: ${$('topic').value.trim() || '(chủ đề)'}.
 Độ dài: ${plan}.
 
 ${RULES}
@@ -611,7 +611,7 @@ async function aiWrite() {
   const sec = lenSeconds();
   const cells = Math.max(3, Math.round((sec - 4) / 5.6));
   const words = Math.round((sec - 4 - cells * 0.35) * 4.2 / 10) * 10;
-  const system = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels) của trung tâm Du Học Hải Dương (du học Đài Loan và Hàn Quốc).\n\n${RULES}`;
+  const system = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels) của trung tâm VQ Phim AI Media (du học Đài Loan và Hàn Quốc).\n\n${RULES}`;
   const user = `Chủ đề: ${$('topic').value.trim()}\nĐộ dài: khoảng ${sec} giây = ${cells} Ô (gồm Ô kết), tổng lời đọc khoảng ${words} tiếng.\nThông tin/nguồn tôi có:\n${$('facts').value.trim() || '(không có — hãy tự tìm nguồn chính thức)'}${schoolPart()}`;
   $('aiBtn').disabled = true;
   $('copyMsg').innerHTML = '<span class="spin"></span>Claude đang tìm nguồn chính thức và viết (khoảng 1–2 phút)...';
@@ -624,7 +624,7 @@ async function aiWrite() {
   $('aiBtn').disabled = false;
 }
 async function copyGpt() {
-  const t = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels) của trung tâm Du Học Hải Dương (du học Đài Loan và Hàn Quốc). Người dùng sẽ gửi chủ đề, độ dài, và có thể kèm thông tin/link. Nhiệm vụ: trả về DUY NHẤT kịch bản đúng định dạng dưới đây để dán thẳng vào phần mềm, không chào hỏi, không giải thích thêm.
+  const t = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels) của trung tâm VQ Phim AI Media (du học Đài Loan và Hàn Quốc). Người dùng sẽ gửi chủ đề, độ dài, và có thể kèm thông tin/link. Nhiệm vụ: trả về DUY NHẤT kịch bản đúng định dạng dưới đây để dán thẳng vào phần mềm, không chào hỏi, không giải thích thêm.
 
 ĐỘ DÀI: giọng đọc khoảng 4 tiếng mỗi giây. 30 giây ≈ 5 Ô, 1 phút ≈ 10 Ô, 2 phút ≈ 20 Ô, 3 phút ≈ 31 Ô (đã gồm Ô kết). Mỗi Ô có lời đọc khoảng 18–24 tiếng.
 
@@ -970,11 +970,11 @@ function makePosts(scriptText) {
   const bl = d.blocks.filter(b => !b.cta);
   const cta = d.blocks.find(b => b.cta);
   const title = d.title || (bl[0] ? bl[0].big : 'Video du học');
-  const contact = (localStorage.getItem('hdvt_contact') || 'Hotline/Zalo: 0912 434 666').trim();
+  const contact = (localStorage.getItem('hdvt_contact') || 'Hotline/Zalo: 0945 577 905').trim();
   const tags = hashtags(scriptText);
   const hook = bl[0] ? bl[0].say : title;
   const points = bl.slice(1).map(b => (b.num ? b.num + '. ' : '✅ ') + b.big + (b.small ? ' – ' + b.small : ''));
-  const ctaLine = cta ? cta.say : 'Comment hoặc inbox Du Học Hải Dương để được tư vấn nhé!';
+  const ctaLine = cta ? cta.say : 'Comment hoặc inbox VQ Phim AI Media để được tư vấn nhé!';
   const src = d.source ? 'Nguồn: ' + d.source : '';
   const tiktok = [hook, '', points.slice(0, 4).join('\n'), '', ctaLine, contact, '', tags.join(' ')].filter((x, i, a) => x !== '' || a[i - 1] !== '').join('\n').trim().slice(0, 2200);
   const facebook = [title.toUpperCase(), '', hook, '', points.join('\n'), '', '👉 ' + ctaLine, contact ? '📞 ' + contact : '', src ? '\n📌 ' + src : '', '', tags.join(' ')].filter(x => x !== null).join('\n').replace(/\n{3,}/g, '\n\n').trim();
@@ -990,7 +990,7 @@ function postsBox(scriptText, id) {
     <textarea id="pt-${id}">${escH(POSTS[id].tiktok)}</textarea>
     <p class="row"><button class="btn or" onclick="copyPost('${id}', this)">Chép bài</button></p>
     <label>SĐT / Zalo thêm vào mọi bài (lưu lại cho lần sau)</label>
-    <input type="text" value="${escH(localStorage.getItem('hdvt_contact') || 'Hotline/Zalo: 0912 434 666')}" placeholder="VD: Hotline/Zalo 09xx xxx xxx" onchange="localStorage.setItem('hdvt_contact', this.value)">
+    <input type="text" value="${escH(localStorage.getItem('hdvt_contact') || 'Hotline/Zalo: 0945 577 905')}" placeholder="VD: Hotline/Zalo 09xx xxx xxx" onchange="localStorage.setItem('hdvt_contact', this.value)">
   </div>`;
 }
 function showPost(id, k, btn) {
@@ -1085,7 +1085,7 @@ async function nhacUpload() {
 
 // ---------------- kho ảnh: hình còn thiếu, câu lệnh vẽ, tải ảnh lên ----------------
 const MISS_MIN = 1.5;                         // điểm khớp dưới mức này = kịch bản chưa có hình hợp
-const STYLE_DRAW = `You will draw illustrations for whiteboard hand-drawn explainer videos of a Vietnamese study-abroad center (Du Học Hải Dương). Keep EVERY image in exactly this same style:
+const STYLE_DRAW = `You will draw illustrations for whiteboard hand-drawn explainer videos of a Vietnamese study-abroad center (VQ Phim AI Media). Keep EVERY image in exactly this same style:
 - Hand-drawn marker doodle, thick clean black outlines, simple flat colors only: royal blue #2046AA, red #D62632, orange #EE8014, light grey, natural skin tone. No shading, no gradients.
 - Plain pure white background. No floor shadow, no frame, no border.
 - NO text, NO letters, NO numbers, NO logos, NO watermark anywhere (signs and papers stay blank).
@@ -1251,7 +1251,7 @@ async function copyRemix() {
   const src = $('hotText').value.trim();
   if (src.length < 20) return alert('Chưa có lời video gốc.');
   const sec = lenSeconds(), cells = Math.max(3, Math.round((sec - 4) / 5.6));
-  const t = `Bạn là biên tập viên kịch bản video vẽ tay của Du Học Hải Dương. Dưới đây là LỜI CỦA MỘT VIDEO CỦA KÊNH KHÁC. Chỉ HỌC Ý TƯỞNG / CHỦ ĐỀ rồi VIẾT MỚI HOÀN TOÀN kịch bản của Du Học Hải Dương, khoảng ${sec} giây (${cells} Ô).
+  const t = `Bạn là biên tập viên kịch bản video vẽ tay của VQ Phim AI Media. Dưới đây là LỜI CỦA MỘT VIDEO CỦA KÊNH KHÁC. Chỉ HỌC Ý TƯỞNG / CHỦ ĐỀ rồi VIẾT MỚI HOÀN TOÀN kịch bản của VQ Phim AI Media, khoảng ${sec} giây (${cells} Ô).
 - CẤM SAO CHÉP: không chép lại câu nào, không có cụm 6 chữ liên tiếp giống bài gốc. Câu mở khác hẳn, đổi thứ tự trình bày, đổi ví dụ, đổi cách kết.
 - Bỏ hết tên kênh, tên trung tâm, số điện thoại, link, lời quảng cáo của bên kia. Không nhắc tới video gốc.
 - Bài gốc có thông tin sai, phóng đại hoặc hứa hẹn kiểu môi giới (bao đậu visa, chắc chắn có việc...) thì KHÔNG lặp lại.
@@ -1342,7 +1342,7 @@ async function start() {
   show('app'); buildIdx(); buildPaRx(); loadVoices(); loadNhac(); mauSet(MAU);
   $('script').value = localStorage.getItem('hdvt_script') || '';
   $('hotText').value = localStorage.getItem('hdvt_hot') || '';
-  $('phone').value = localStorage.getItem('hdvt_contact') || 'Hotline/Zalo: 0912 434 666';
+  $('phone').value = localStorage.getItem('hdvt_contact') || 'Hotline/Zalo: 0945 577 905';
   $('cta').checked = localStorage.getItem('hdvt_cta') !== '0';
   preview();
   const j = localStorage.getItem('hdvt_job'); if (j) watch(j);
