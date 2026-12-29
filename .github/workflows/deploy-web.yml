@@ -21,20 +21,20 @@ jobs:
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: 9e580584c0065365f8ba742796a3379f
-steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-      - name: Dang web
-        run: npx --yes wrangler@4 deploy
-      - name: Cai ma bi mat
-        env:
-          GH_TOKEN: ${{ secrets.GH_PAT }}
-          APP_PASSWORD: ${{ secrets.APP_PASSWORD }}
-          CLAUDE_KEY: ${{ secrets.CLAUDE_KEY }}
-          SUPADATA_KEY: ${{ secrets.SUPADATA_KEY }}
-        run: |
-          node -e 'const e=process.env,o={GH_TOKEN:e.GH_TOKEN,APP_PASSWORD:e.APP_PASSWORD};for(const k of ["CLAUDE_KEY","SUPADATA_KEY"])if(e[k])o[k]=e[k];process.stdout.write(JSON.stringify(o))' > /tmp/s.json
-          npx --yes wrangler@4 secret bulk /tmp/s.json
-          rm /tmp/s.json
+    steps:
+          - uses: actions/checkout@v4
+          - uses: actions/setup-node@v4
+            with:
+              node-version: "22"
+          - name: Dang web
+            run: npx --yes wrangler@4 deploy
+          - name: Cai ma bi mat
+            env:
+              GH_TOKEN: ${{ secrets.GH_PAT }}
+              APP_PASSWORD: ${{ secrets.APP_PASSWORD }}
+              CLAUDE_KEY: ${{ secrets.CLAUDE_KEY }}
+              SUPADATA_KEY: ${{ secrets.SUPADATA_KEY }}
+            run: |
+              node -e 'const e=process.env,o={GH_TOKEN:e.GH_TOKEN,APP_PASSWORD:e.APP_PASSWORD};for(const k of ["CLAUDE_KEY","SUPADATA_KEY"])if(e[k])o[k]=e[k];process.stdout.write(JSON.stringify(o))' > /tmp/s.json
+              npx --yes wrangler@4 secret bulk /tmp/s.json
+              rm /tmp/s.json
