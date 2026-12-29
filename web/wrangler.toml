@@ -1,4 +1,4 @@
-name = "hdvetay"
+name = "vq-phim-ai-media"
 main = "src/worker.js"
 compatibility_date = "2025-01-01"
 workers_dev = true
